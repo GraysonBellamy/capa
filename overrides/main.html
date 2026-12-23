@@ -1,1 +1,10 @@
 {% extends "base.html" %}
+
+{# A page can set its whole <title> with "seo_title" in its front matter. #}
+{% block htmltitle %}
+  {% if page.meta and page.meta.seo_title %}
+    <title>{{ page.meta.seo_title }}</title>
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}

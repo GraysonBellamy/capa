@@ -1,4 +1,5 @@
 ---
+seo_title: "capa: Control and Data Acquisition for a Controlled-Atmosphere Pyrolysis Apparatus"
 description: capa — Python control and DAQ for a controlled-atmosphere pyrolysis lab instrument driving NI-DAQ, Watlow, Alicat, Sartorius, Fuji, FLIR into sealed bundles.
 hide:
   - navigation
