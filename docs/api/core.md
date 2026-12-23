@@ -1,5 +1,5 @@
 ---
-description: capa.core API — runtime primitives: monotonic clock, data bus, ring buffers, backpressure policies, units, logging, and plugin entry-point registry.
+description: "capa.core API — runtime primitives: monotonic clock, data bus, ring buffers, backpressure policies, units, logging, and plugin entry-point registry."
 ---
 
 # `capa.core`
