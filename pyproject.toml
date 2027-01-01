@@ -111,6 +111,7 @@ test = [
     "anyio[trio]>=4.6",
 ]
 docs = [
+    "mkdocstrings>=1.0.7",
     "zensical>=0.0.33",
     "mkdocstrings-python>=1.12",
 ]
